@@ -48,7 +48,6 @@ svg{fill:none;stroke:var(--wine);stroke-width:1.4;stroke-linejoin:round;margin-b
 @media(max-width:540px){
 .wechat-posts a{padding:18px}
 .wechat-posts img{display:none}
-.wechat-posts a:first-child p{display:none}
 }
 #contact{background:#f0e6da}
 .phone{gap:18px;margin-bottom:10px}
