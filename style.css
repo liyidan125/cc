@@ -55,9 +55,13 @@ svg{fill:none;stroke:var(--wine);stroke-width:1.4;stroke-linejoin:round;margin-b
 button{cursor:pointer;border:1px solid #bb9b88;background:transparent;border-radius:6px;padding:6px 10px}
 address{font-style:normal;margin-top:24px}
 address a{display:block;color:#48382f;padding:4px 0}
-.codes{display:grid;grid-template-columns:1fr 1fr;gap:16px;text-align:center}
+.codes{display:grid;width:min(100%,512px);grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;text-align:center}
 .codes img{display:block;width:100%;max-width:160px;height:auto;margin:0 auto 8px}
-.codes small{grid-column:span 2}
+.codes>small{grid-column:1/-1}
+@media(max-width:600px){
+.codes{grid-template-columns:repeat(2,minmax(0,1fr))}
+.codes>a:first-child{grid-column:1/-1}
+}
 footer{padding-block:30px;color:var(--muted);align-items:start}
 details{max-width:680px}
 summary{cursor:pointer}
